@@ -20,7 +20,21 @@ const games = [
     image: getImage("cp_box.jpg"),
     shortReview: "The most authentic cyberpunk experience in a world run by corrupt megacorps",
     path: "/Cyberpunk",
-  }
+  },
+    {
+    id: "bf6",
+    title: "Battlefield 6",
+    image: getImage("bf6_box.jpg"),
+    shortReview: "The most authentic cyberpunk experience in a world run by corrupt megacorps",
+    path: "/BF6",
+  },
+    {
+    id: "rdr2",
+    title: "Red Dead Redemption 2",
+    image: getImage("rdr2_box.jpg"),
+    shortReview: "The most authentic cyberpunk experience in a world run by corrupt megacorps",
+    path: "/RDR2",
+  },
 ];
 
 
